@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng Ký - Trọng Nhân FQG</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="nav-container">
+            <a href="trangchu1.html" class="logo">Trọng Nhân <span>FQG</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="trangchu1.html">Trang Chủ</a></li>
+                    <li><a href="sanpham1.html">Sản Phẩm</a></li>
+                    <li><a href="dangnhap1.html">Đăng Nhập</a></li>
+                    <li><a href="dangky1.html" class="active">Đăng Ký</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="form-container" style="max-width: 700px;">
+            <div class="form-header">
+                <h1>Đăng ký hội viên</h1>
+                <p>Khởi đầu trải nghiệm mua sắm đẳng cấp cùng Trọng Nhân FQG</p>
+            </div>
+
+            <form action="#" method="POST">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                    <div class="form-group">
+                        <label for="fullname">Họ và tên</label>
+                        <input type="text" id="fullname" name="fullname" class="form-control"
+                            placeholder="VD: Nguyễn Văn A" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Địa chỉ Email</label>
+                        <input type="email" id="email" name="email" class="form-control" placeholder="email@example.com"
+                            required>
+                    </div>
+                </div>
+
+                <fieldset class="form-fieldset">
+                    <legend>Giới tính</legend>
+                    <div class="options-group">
+                        <label class="custom-control">
+                            <input type="radio" name="gender" value="nam" checked> Nam
+                        </label>
+                        <label class="custom-control">
+                            <input type="radio" name="gender" value="nu"> Nữ
+                        </label>
+                        <label class="custom-control">
+                            <input type="radio" name="gender" value="khac"> Khác
+                        </label>
+                    </div>
+                </fieldset>
+
+                <fieldset class="form-fieldset">
+                    <legend>Sở thích (Chọn nhiều)</legend>
+                    <div class="options-group" style="display: grid; grid-template-columns: repeat(3, 1fr);">
+                        <label class="custom-control"><input type="checkbox" name="hobby" value="docsach"> Đọc
+                            sách</label>
+                        <label class="custom-control"><input type="checkbox" name="hobby" value="amnhac"> Âm
+                            nhạc</label>
+                        <label class="custom-control"><input type="checkbox" name="hobby" value="dabanh"> Đá
+                            banh</label>
+                        <label class="custom-control"><input type="checkbox" name="hobby" value="thethao"> Thể
+                            thao</label>
+                        <label class="custom-control"><input type="checkbox" name="hobby" value="amthuc"> Ẩm
+                            thực</label>
+                        <label class="custom-control"><input type="checkbox" name="hobby" value="dulich"> Du
+                            lịch</label>
+                        <label class="custom-control"><input type="checkbox" name="hobby" value="nauan"> Nấu ăn</label>
+                        <label class="custom-control"><input type="checkbox" name="hobby" value="camtrai"> Cắm
+                            trại</label>
+                    </div>
+                </fieldset>
+
+                <div class="form-group">
+                    <label for="birthplace">Chọn nơi sinh</label>
+                    <select id="birthplace" name="birthplace" class="form-control">
+                        <option value="" disabled selected>-- Chọn Tỉnh / Thành phố --</option>
+                        <option value="hcm">Hồ Chí Minh</option>
+                        <option value="hn">Hà Nội</option>
+                        <option value="ct">Cần Thơ</option>
+                        <option value="dn">Đà Nẵng</option>
+                        <option value="hp">Hải Phòng</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="bio">Giới thiệu ngắn về bản thân</label>
+                    <textarea id="bio" name="bio" class="form-control"
+                        placeholder="Chia sẻ một chút về bạn..."></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">Hoàn tất đăng ký</button>
+                    <button type="reset" class="btn btn-secondary">Nhập lại</button>
+                </div>
+
+                <div class="form-footer">
+                    Đã có tài khoản? <a href="dangnhap1.html">Đăng nhập</a>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">Trọng Nhân <span>FQG</span></div>
+            <p class="footer-text">© 2026 Trọng Nhân FQG. Tất cả các quyền được bảo lưu. Sản phẩm chính hãng.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

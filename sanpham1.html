@@ -1,0 +1,296 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sản Phẩm - Trọng Nhân FQG</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="nav-container">
+      <a href="trangchu1.html" class="logo">Trọng Nhân <span>FQG</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="trangchu1.html">Trang Chủ</a></li>
+          <li><a href="sanpham1.html" class="active">Sản Phẩm</a></li>
+          <li><a href="dangnhap1.html">Đăng Nhập</a></li>
+          <li><a href="dangky1.html">Đăng Ký</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="products-wrapper">
+      <h1 class="page-title">Tất cả sản phẩm</h1>
+
+      <div style="text-align: center; margin-bottom: 30px;">
+        <input type="text" id="searchInput" onkeyup="searchProduct()" placeholder="Tìm tên sản phẩm..."
+          style="padding: 10px; width: 300px; max-width: 100%; border: 1px solid #ccc; border-radius: 5px;">
+      </div>
+
+      <div class="products-grid" id="productList">
+
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400" alt="Đồng Hồ">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Đồng Hồ Thông Minh</h3>
+            <div class="product-price">8,990,000đ</div>
+            <div class="product-actions">
+              <a href="thanhtoan1.html" class="btn btn-primary"
+                style="text-decoration: none; display: block; text-align: center; box-sizing: border-box;">Mua ngay</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400" alt="Tai Nghe">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Tai Nghe Không Dây</h3>
+            <div class="product-price">3,450,000đ</div>
+            <div class="product-actions">
+              <a href="thanhtoan1.html" class="btn btn-primary"
+                style="text-decoration: none; display: block; text-align: center; box-sizing: border-box;">Mua ngay</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=400" alt="Vòng tay">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Vòng Tay Sức Khỏe</h3>
+            <div class="product-price">1,200,000đ</div>
+            <div class="product-actions">
+              <a href="thanhtoan1.html" class="btn btn-primary"
+                style="text-decoration: none; display: block; text-align: center; box-sizing: border-box;">Mua ngay</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=400" alt="Loa">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Loa Bluetooth Mini</h3>
+            <div class="product-price">2,100,000đ</div>
+            <div class="product-actions">
+              <a href="thanhtoan1.html" class="btn btn-primary"
+                style="text-decoration: none; display: block; text-align: center; box-sizing: border-box;">Mua ngay</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=400" alt="Giày">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Giày Chạy Bộ Nam</h3>
+            <div class="product-price">1,850,000đ</div>
+            <div class="product-actions">
+              <a href="thanhtoan1.html" class="btn btn-primary"
+                style="text-decoration: none; display: block; text-align: center; box-sizing: border-box;">Mua ngay</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1527443195645-1133f7f28990?w=400" alt="Ốp">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Ốp Lưng Da Cừu</h3>
+            <div class="product-price">450,000đ</div>
+            <div class="product-actions">
+              <a href="thanhtoan1.html" class="btn btn-primary"
+                style="text-decoration: none; display: block; text-align: center; box-sizing: border-box;">Mua ngay</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400" alt="Balo">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Balo Đa Năng Chống Nước</h3>
+            <div class="product-price">850,000đ</div>
+            <div class="product-actions">
+              <a href="thanhtoan1.html" class="btn btn-primary"
+                style="text-decoration: none; display: block; text-align: center; box-sizing: border-box;">Mua ngay</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=400" alt="Chuột">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Chuột Máy Tính Không Dây</h3>
+            <div class="product-price">650,000đ</div>
+            <div class="product-actions">
+              <a href="thanhtoan1.html" class="btn btn-primary"
+                style="text-decoration: none; display: block; text-align: center; box-sizing: border-box;">Mua ngay</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1595225476474-87563907a212?w=400" alt="Bàn phím">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Bàn Phím Cơ Gaming</h3>
+            <div class="product-price">1,500,000đ</div>
+            <div class="product-actions">
+              <a href="thanhtoan1.html" class="btn btn-primary"
+                style="text-decoration: none; display: block; text-align: center; box-sizing: border-box;">Mua ngay</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=400" alt="Kính">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Kính Mát Thời Trang</h3>
+            <div class="product-price">950,000đ</div>
+            <div class="product-actions">
+              <a href="thanhtoan1.html" class="btn btn-primary"
+                style="text-decoration: none; display: block; text-align: center; box-sizing: border-box;">Mua ngay</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400" alt="Áo khoác">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Áo Khoác Gió Nam Nữ</h3>
+            <div class="product-price">750,000đ</div>
+            <div class="product-actions">
+              <a href="thanhtoan1.html" class="btn btn-primary"
+                style="text-decoration: none; display: block; text-align: center; box-sizing: border-box;">Mua ngay</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=400" alt="Nón">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Nón Lưỡi Trai Logo</h3>
+            <div class="product-price">250,000đ</div>
+            <div class="product-actions">
+              <a href="thanhtoan1.html" class="btn btn-primary"
+                style="text-decoration: none; display: block; text-align: center; box-sizing: border-box;">Mua ngay</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400" alt="Điện thoại">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Điện Thoại Trọng Nhân Phone 1</h3>
+            <div class="product-price">15,990,000đ</div>
+            <div class="product-actions">
+              <a href="thanhtoan1.html" class="btn btn-primary"
+                style="text-decoration: none; display: block; text-align: center; box-sizing: border-box;">Mua ngay</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400" alt="Laptop">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Laptop Đồ Họa MasterX</h3>
+            <div class="product-price">25,500,000đ</div>
+            <div class="product-actions">
+              <a href="thanhtoan1.html" class="btn btn-primary"
+                style="text-decoration: none; display: block; text-align: center; box-sizing: border-box;">Mua ngay</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=400" alt="Sạc">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Pin Sạc Dự Phòng 10000mAh</h3>
+            <div class="product-price">400,000đ</div>
+            <div class="product-actions">
+              <a href="thanhtoan1.html" class="btn btn-primary"
+                style="text-decoration: none; display: block; text-align: center; box-sizing: border-box;">Mua ngay</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=400" alt="Máy ảnh">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Máy Ảnh Kỹ Thuật Số</h3>
+            <div class="product-price">12,000,000đ</div>
+            <div class="product-actions">
+              <a href="thanhtoan1.html" class="btn btn-primary"
+                style="text-decoration: none; display: block; text-align: center; box-sizing: border-box;">Mua ngay</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">Trọng Nhân <span>FQG</span></div>
+      <p class="footer-text">© 2026 Trọng Nhân FQG. Tất cả các quyền được bảo lưu. Sản phẩm chính hãng.</p>
+    </div>
+  </footer>
+
+  <script>
+    function searchProduct() {
+      var input = document.getElementById("searchInput");
+      var filter = input.value.toLowerCase();
+      var grid = document.getElementById("productList");
+      var cards = grid.getElementsByClassName("product-card");
+
+      for (var i = 0; i < cards.length; i++) {
+        var titleContainer = cards[i].getElementsByClassName("product-title")[0];
+        if (titleContainer) {
+          var titleText = titleContainer.textContent || titleContainer.innerText;
+          if (titleText.toLowerCase().indexOf(filter) > -1) {
+            cards[i].style.display = "";
+          } else {
+            cards[i].style.display = "none";
+          }
+        }
+      }
+    }
+  </script>
+
+</body>
+
+</html>

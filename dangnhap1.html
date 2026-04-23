@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng Nhập - Trọng Nhân FQG</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="nav-container">
+            <a href="trangchu1.html" class="logo">Trọng Nhân <span>FQG</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="trangchu1.html">Trang Chủ</a></li>
+                    <li><a href="sanpham1.html">Sản Phẩm</a></li>
+                    <li><a href="dangnhap1.html" class="active">Đăng Nhập</a></li>
+                    <li><a href="dangky1.html">Đăng Ký</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="form-container">
+            <div class="form-header">
+                <h1>Chào mừng trở lại</h1>
+                <p>Đăng nhập vào tài khoản của bạn để tiếp tục</p>
+            </div>
+
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="username">Tên đăng nhập hoặc Email</label>
+                    <input type="text" id="username" name="username" class="form-control"
+                        placeholder="Nhập tên đăng nhập của bạn" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Mật khẩu</label>
+                    <input type="password" id="password" name="password" class="form-control" placeholder="••••••••"
+                        required>
+                </div>
+
+                <div class="form-group"
+                    style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+                    <label class="custom-control" style="margin-bottom: 0;">
+                        <input type="checkbox" name="remember"> Ghi nhớ đăng nhập
+                    </label>
+                    <a href="#" style="color: var(--primary); text-decoration: none; font-size: 0.95rem;">Quên mật
+                        khẩu?</a>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Đăng Nhập</button>
+
+                <div class="form-footer">
+                    Chưa có tài khoản? <a href="dangky1.html">Đăng ký ngay</a>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">Trọng Nhân <span>FQG</span></div>
+            <p class="footer-text">© 2026 Trọng Nhân FQG. Tất cả các quyền được bảo lưu. Sản phẩm chính hãng.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
